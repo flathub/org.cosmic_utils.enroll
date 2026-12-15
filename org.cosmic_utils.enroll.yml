@@ -40,6 +40,6 @@ modules:
     sources:
       - type: git
         url: https://github.com/cosmic-utils/enroll.git
-        tag: v1.2.12
-        commit: 647c1edd326c4e2b898dd5166c962952164fd08b
+        tag: v1.2.13
+        commit: 9ec1c603bc414904fe822cb5973b4bc10914c11a
       - cargo-sources.json
